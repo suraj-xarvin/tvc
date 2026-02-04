@@ -1,0 +1,1684 @@
+2024-02-11 12:39:40,180 - INFO - 
+[1m[34m            [4m[1m[6m StarOps Pvt Ltd Thermal cycling laboratory [0m[0m[0m
+2024-02-11 12:39:40,192 - INFO - [30m[1m
+-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_[0m
+2024-02-11 12:39:40,192 - INFO - 
+[1m[34m                         [4mStarting the CLI socket server[0m[0m
+2024-02-11 12:39:40,192 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: CLI socket connection server .... waiting to accept connection[0m
+2024-02-11 12:39:40,708 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: CLI socket connection server .... waiting to accept connection[0m
+2024-02-11 12:39:41,229 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: CLI socket connection server .... waiting to accept connection[0m
+2024-02-11 12:39:41,750 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: CLI socket connection server .... waiting to accept connection[0m
+2024-02-11 12:39:50,517 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: client socket connected[0m
+2024-02-11 12:39:50,538 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: received data {'connection': [None, None, None, True]}[0m
+2024-02-11 12:39:50,561 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: CLI server connected [0m
+2024-02-11 12:40:00,218 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: received data {'usb_device_assign': [None, None, None, True]}[0m
+2024-02-11 12:40:00,234 - INFO - [30m[1m
+_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-[0m
+2024-02-11 12:40:00,239 - INFO - 
+[1m[34m                        [4mbeginning the usb port segregate.[0m[0m
+2024-02-11 12:40:00,259 - DEBUG - [34m
+DAQ	:	[0m[36mFetching the port_scanning_order from config file.[0m
+2024-02-11 12:40:00,780 - DEBUG - [34m
+DAQ	:	[0m[36mFetching the port_scanning_order from config file.[0m
+2024-02-11 12:40:01,301 - DEBUG - [34m
+DAQ	:	[0m[36mFetching the port_scanning_order from config file.[0m
+2024-02-11 12:40:01,823 - DEBUG - [34m
+DAQ	:	[0m[36mFetching the port_scanning_order from config file.[0m
+2024-02-11 12:40:02,344 - DEBUG - [34m[1m
+DAQ	:	[0m[32m[3m['pirani1', 'pirani2', 'penning', 'chiller', 'thermocouple'][0m[0m
+2024-02-11 12:40:02,359 - DEBUG - [34m[1m
+DAQ	:	[0m[32mFetching the VendorID and ProductID from config file.[0m
+2024-02-11 12:40:02,375 - DEBUG - [34m[1m
+DAQ	:	[0m[32m[3m VendorID: pirani1 --> 1027 | pirani2 --> 1027 | penning --> 1027 | chiller --> 1659 | thermocouple --> 1027[0m[0m
+2024-02-11 12:40:02,380 - DEBUG - [34m[1m
+DAQ	:	[0m[32m[3m ProductID: pirani1 --> 24577 | pirani2 --> 24577 | penning --> 24577 | chiller --> 8963 | thermocouple --> 24597[0m[0m
+2024-02-11 12:40:02,395 - DEBUG - [34m[1m
+DAQ	:	[0m[32m[3m serial number: pirani1 --> AU06D8I1 | pirani2 --> AU06DCLM | penning --> AU06DB0N | chiller --> None | thermocouple --> D30DOGT1[0m[0m
+2024-02-11 12:40:02,416 - DEBUG - [34m
+DAQ	:	[0m[36mscanning the available usb ports.[0m
+2024-02-11 12:40:02,937 - DEBUG - [34m
+DAQ	:	[0m[36mscanning the available usb ports.[0m
+2024-02-11 12:40:03,458 - DEBUG - [34m
+DAQ	:	[0m[36mscanning the available usb ports.[0m
+2024-02-11 12:40:03,979 - DEBUG - [34m
+DAQ	:	[0m[36mscanning the available usb ports.[0m
+2024-02-11 12:40:06,165 - DEBUG - [34m[1m
+DAQ	:	[0m[32m/dev/ttyUSB4 | /dev/ttyUSB3 | /dev/ttyUSB2 | /dev/ttyUSB0 | /dev/ttyUSB1[0m
+2024-02-11 12:40:06,165 - DEBUG - [34m[1m
+DAQ	:	[0m[32mstarted port segregation.[0m
+2024-02-11 12:40:06,165 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpirani1[0m.[0m
+2024-02-11 12:40:06,681 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpirani1[0m.[0m
+2024-02-11 12:40:07,202 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpirani1[0m.[0m
+2024-02-11 12:40:07,723 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpirani1[0m.[0m
+2024-02-11 12:40:08,265 - DEBUG - [34m[1m
+DAQ	:	[0m[32mfound  pirani1_device on the usb device :	 [3m[4m/dev/ttyUSB3[0m.[0m
+2024-02-11 12:40:08,270 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpirani2[0m.[0m
+2024-02-11 12:40:08,776 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpirani2[0m.[0m
+2024-02-11 12:40:09,287 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpirani2[0m.[0m
+2024-02-11 12:40:09,798 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpirani2[0m.[0m
+2024-02-11 12:40:10,355 - DEBUG - [34m[1m
+DAQ	:	[0m[32mfound  pirani2_device on the usb device :	 [3m[4m/dev/ttyUSB0[0m.[0m
+2024-02-11 12:40:10,391 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpenning[0m.[0m
+2024-02-11 12:40:10,907 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpenning[0m.[0m
+2024-02-11 12:40:11,428 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpenning[0m.[0m
+2024-02-11 12:40:11,949 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mpenning[0m.[0m
+2024-02-11 12:40:12,496 - DEBUG - [34m[1m
+DAQ	:	[0m[32mfound  penning_device on the usb device :	 [3m[4m/dev/ttyUSB4[0m.[0m
+2024-02-11 12:40:12,538 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mchiller[0m.[0m
+2024-02-11 12:40:13,059 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mchiller[0m.[0m
+2024-02-11 12:40:13,580 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mchiller[0m.[0m
+2024-02-11 12:40:14,101 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mchiller[0m.[0m
+2024-02-11 12:40:14,648 - DEBUG - [34m[1m
+DAQ	:	[0m[32mfound  chiller_device on the usb device :	 [3m[4m/dev/ttyUSB1[0m.[0m
+2024-02-11 12:40:14,669 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mthermocouple[0m.[0m
+2024-02-11 12:40:15,174 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mthermocouple[0m.[0m
+2024-02-11 12:40:15,691 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mthermocouple[0m.[0m
+2024-02-11 12:40:16,212 - DEBUG - [34m
+DAQ	:	[0m[36mscanning... for the device [3mthermocouple[0m.[0m
+2024-02-11 12:40:16,753 - DEBUG - [34m[1m
+DAQ	:	[0m[32mfound  thermocouple_device on the usb device :	 [3m[4m/dev/ttyUSB2[0m.[0m
+2024-02-11 12:40:16,794 - INFO - [30m[1m
+-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_[0m
+2024-02-11 12:40:16,805 - INFO - 
+[1m[34m                              [4mUSB port assign begin[0m[0m
+2024-02-11 12:40:16,815 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device connection state from config file[0m
+2024-02-11 12:40:17,331 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device connection state from config file[0m
+2024-02-11 12:40:17,852 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device connection state from config file[0m
+2024-02-11 12:40:18,373 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device connection state from config file[0m
+2024-02-11 12:40:18,894 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: read all the properties[0m
+2024-02-11 12:40:18,915 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device chiller[0m
+2024-02-11 12:40:19,436 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device chiller[0m
+2024-02-11 12:40:19,957 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device chiller[0m
+2024-02-11 12:40:20,478 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device chiller[0m
+2024-02-11 12:40:20,999 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: USB PORT: /dev/ttyUSB1[0m
+2024-02-11 12:40:21,087 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: created serial object successfully[0m
+2024-02-11 12:40:21,097 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani1[0m
+2024-02-11 12:40:21,618 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani1[0m
+2024-02-11 12:40:22,139 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani1[0m
+2024-02-11 12:40:22,660 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani1[0m
+2024-02-11 12:40:23,181 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: USB PORT: /dev/ttyUSB3[0m
+2024-02-11 12:40:23,264 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: created serial object successfully[0m
+2024-02-11 12:40:23,284 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani2[0m
+2024-02-11 12:40:23,800 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani2[0m
+2024-02-11 12:40:24,321 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani2[0m
+2024-02-11 12:40:24,837 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani2[0m
+2024-02-11 12:40:25,358 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: USB PORT: /dev/ttyUSB0[0m
+2024-02-11 12:40:25,441 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: created serial object successfully[0m
+2024-02-11 12:40:25,457 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device penning[0m
+2024-02-11 12:40:25,973 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device penning[0m
+2024-02-11 12:40:26,494 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device penning[0m
+2024-02-11 12:40:27,015 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device penning[0m
+2024-02-11 12:40:27,536 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: USB PORT: /dev/ttyUSB4[0m
+2024-02-11 12:40:27,614 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: created serial object successfully[0m
+2024-02-11 12:40:27,625 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device thermocouple[0m
+2024-02-11 12:40:28,136 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device thermocouple[0m
+2024-02-11 12:40:28,652 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device thermocouple[0m
+2024-02-11 12:40:29,168 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device thermocouple[0m
+2024-02-11 12:40:29,679 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: USB PORT: /dev/ttyUSB2[0m
+2024-02-11 12:40:29,779 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: created serial object successfully[0m
+2024-02-11 12:40:39,931 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: received data {'start_dash_socket': [None, None, None, True]}[0m
+2024-02-11 12:40:39,941 - INFO - [30m[1m
+-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_[0m
+2024-02-11 12:40:39,942 - INFO - 
+[1m[34m                           [4mstarting the socket server[0m[0m
+2024-02-11 12:40:39,942 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: scanning  config file.....[0m
+2024-02-11 12:40:40,448 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: scanning  config file.....[0m
+2024-02-11 12:40:40,969 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: scanning  config file.....[0m
+2024-02-11 12:40:41,490 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: scanning  config file.....[0m
+2024-02-11 12:40:42,011 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: getting the ip address and port number.....[0m
+2024-02-11 12:40:42,532 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: getting the ip address and port number.....[0m
+2024-02-11 12:40:43,053 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: getting the ip address and port number.....[0m
+2024-02-11 12:40:43,574 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: getting the ip address and port number.....[0m
+2024-02-11 12:40:44,131 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: socket server started on 10.10.5.59:	2844[0m
+2024-02-11 12:40:44,147 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:40:44,668 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:40:45,191 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:40:45,712 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:40:47,961 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: Client ip address:	 [4m('10.10.5.59', 46276)[0m[0m
+2024-02-11 12:40:47,966 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: Socket server is ready to receive the data from client[0m
+2024-02-11 12:40:47,981 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'connection': True}.[0m
+2024-02-11 12:40:48,002 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'connected'}.[0m
+2024-02-11 12:41:27,274 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'database_connect': True}.[0m
+2024-02-11 12:41:27,280 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: checking the database connection state using config file[0m
+2024-02-11 12:41:27,337 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: successfully created the database object conn||cursor[0m
+2024-02-11 12:41:27,337 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'database connected successfully'}.[0m
+2024-02-11 12:41:30,833 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'check_chiller_limits': True}.[0m
+2024-02-11 12:41:30,839 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: checking the chiller connection state using config file[0m
+2024-02-11 12:41:35,528 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: read_chiller --> [150.0, -97.0, 33.49][0m
+2024-02-11 12:41:35,549 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': [150.0, -97.0, 33.49]}.[0m
+2024-02-11 12:45:12,190 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'check_chiller_limits': True}.[0m
+2024-02-11 12:45:12,206 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: checking the chiller connection state using config file[0m
+2024-02-11 12:45:16,781 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: read_chiller --> [150.0, -97.0, 27.7][0m
+2024-02-11 12:45:16,802 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': [150.0, -97.0, 27.7]}.[0m
+2024-02-11 12:45:21,958 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'write_chiller_settings': True}.[0m
+2024-02-11 12:45:21,973 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: checking the chiller connection state using config file[0m
+2024-02-11 12:45:24,417 - DEBUG - [34m[1m
+DAQ	:	[0m[32m(datetime.datetime(2024, 2, 11, 12, 45, 24, 407320), '35.16', 27.61)[0m
+2024-02-11 12:45:24,438 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': "(datetime.datetime(2024, 2, 11, 12, 45, 24, 407320), '35.16', 27.61)"}.[0m
+2024-02-11 12:45:26,670 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'load_chiller_settings': {'start_temp': '28'}}.[0m
+2024-02-11 12:45:26,671 - DEBUG - [34m[1m
+DAQ	:	[0m[32mloaded the initial conditions of chiller device to config file[0m
+2024-02-11 12:45:26,676 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'chiller settings load successfully'}.[0m
+2024-02-11 12:45:29,598 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'daq_settings': ['t1', 't2', 't3', 't4', 't5'], 'daq_db_name': 't240211_chiller_check_3_sensor_table', 'chiller_db_name': 't240211_chiller_check_3_chiller_temp', 'dwell_data': [5, 5, 5, 5, 5, 5, 5, 5, 5, 5], 'profile_temp_data': [28, 10, 28, 20, 28, 15, 28, 26, 24, 25], 'ramp_rate': '0.1'}.[0m
+2024-02-11 12:45:29,603 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	:  settings has been successfully updated[0m
+2024-02-11 12:45:29,625 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'DAQ settings loaded successfully'}.[0m
+2024-02-11 12:45:34,409 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: received data {'start_profile_ctrl': [None, None, None, True]}[0m
+2024-02-11 12:45:34,409 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: received data validated successfully[0m
+2024-02-11 12:45:34,409 - WARNING - [34m
+DAQ	:	[0m[33mCLI	: Response data {'start_profile_ctrl': [True]}[0m
+2024-02-11 12:45:34,409 - INFO - [30m[1m
+-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_[0m
+2024-02-11 12:45:34,410 - INFO - 
+[1m[34m                     [4mStarting the profile control pre-check[0m[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Checking the dwell list[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: dwell list : [5, 5, 5, 5, 5, 5, 5, 5, 5, 5][0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Checking the temperature list[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: temperature list : [28, 10, 28, 20, 28, 15, 28, 26, 24, 25][0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Checking the ramp rate[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Ramp rate : 0.1[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Checking the database connection[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Database connection is True[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Checking the hardware connection[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: device_chiller : OK[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: device_pirani1 : OK[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: device_pirani2 : OK[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: device_penning : OK[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: device_thermocouple : OK[0m
+2024-02-11 12:45:34,410 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Entering the profile control[0m
+2024-02-11 12:45:34,411 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Initiated control dwell is number:	 1[0m
+2024-02-11 12:45:34,411 - INFO - [30m[1m
+-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_[0m
+2024-02-11 12:45:34,411 - INFO - 
+[1m[34m                       [4mStarting the profile control dwell[0m[0m
+2024-02-11 12:45:42,970 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'data_log': False}.[0m
+2024-02-11 12:45:42,975 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: data log stopped.[0m
+2024-02-11 12:45:42,981 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'data log stopped'}.[0m
+2024-02-11 12:45:46,762 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'data_log': True}.[0m
+2024-02-11 12:45:46,768 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: data log started.[0m
+2024-02-11 12:45:46,768 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'data log started'}.[0m
+2024-02-11 12:45:46,769 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Dwell end time 2024-02-11 12:50:46.768282[0m
+2024-02-11 12:45:46,769 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Dwell end time 2024-02-11 12:50:46.768282[0m
+2024-02-11 12:45:47,792 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	27.53[0m
+2024-02-11 12:45:47,802 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:45:47,802 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:45:47,802 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:45:47,802 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:45:48,889 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0025, 0.00187515420675][0m
+2024-02-11 12:45:48,889 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:45:49,054 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'chiller': 'ON'}.[0m
+2024-02-11 12:45:49,054 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: checking the chiller connection state using config file[0m
+2024-02-11 12:45:49,914 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[0.00014, 0.00010500863557799999][0m
+2024-02-11 12:45:49,914 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:45:50,055 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: chiller_state :ON[0m
+2024-02-11 12:45:50,056 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'ON'}.[0m
+2024-02-11 12:45:50,921 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [28.6, 301.6, 28.6, 301.6, 29.0, 302.0, 28.8, 301.8, 28.6, 301.6][0m
+2024-02-11 12:45:50,921 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:45:50,922 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:45:50,922 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 4.152994394302368.[0m
+2024-02-11 12:45:53,845 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	27.59[0m
+2024-02-11 12:45:53,850 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:45:53,850 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0025, 0.00187515420675, 0.00014, 0.00010500863557799999, datetime.datetime(2024, 2, 11, 12, 45, 50, 921881), 28.6, 301.6, 28.6, 301.6, 29.0, 302.0, 28.8, 301.8, 28.6, 301.6, '35.16', 27.53, 0.0, []][0m
+2024-02-11 12:45:53,856 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:45:53,856 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.084956169128418.[0m
+2024-02-11 12:45:59,830 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	27.69[0m
+2024-02-11 12:45:59,836 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:45:59,837 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0605494976043701.[0m
+2024-02-11 12:46:05,815 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	27.84[0m
+2024-02-11 12:46:05,820 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:46:05,820 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0424423217773438.[0m
+2024-02-11 12:46:11,867 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	28.06[0m
+2024-02-11 12:46:11,873 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:46:11,874 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0918958187103271.[0m
+2024-02-11 12:46:17,853 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	28.35[0m
+2024-02-11 12:46:17,860 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:46:17,860 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:46:17,860 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:46:17,860 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:46:18,980 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0025, 0.00187515420675][0m
+2024-02-11 12:46:18,981 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:46:20,003 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[7.5e-05, 5.625462620249999e-05][0m
+2024-02-11 12:46:20,004 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:46:21,010 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [28.3, 301.3, 28.3, 301.3, 28.6, 301.6, 28.3, 301.3, 28.2, 301.2][0m
+2024-02-11 12:46:21,010 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:46:21,011 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:46:21,011 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 4.223639726638794.[0m
+2024-02-11 12:46:23,839 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	28.69[0m
+2024-02-11 12:46:23,845 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:46:23,845 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0025, 0.00187515420675, 7.5e-05, 5.625462620249999e-05, datetime.datetime(2024, 2, 11, 12, 46, 21, 10813), 28.3, 301.3, 28.3, 301.3, 28.6, 301.6, 28.3, 301.3, 28.2, 301.2, '35.16', 28.35, 0.0, []][0m
+2024-02-11 12:46:23,852 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:46:23,852 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0628461837768555.[0m
+2024-02-11 12:46:29,824 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	29.05[0m
+2024-02-11 12:46:29,831 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:46:29,832 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.037926197052002.[0m
+2024-02-11 12:46:35,876 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	29.42[0m
+2024-02-11 12:46:35,881 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:46:35,882 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0838525295257568.[0m
+2024-02-11 12:46:41,862 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	29.76[0m
+2024-02-11 12:46:41,867 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:46:41,867 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0655667781829834.[0m
+2024-02-11 12:46:47,848 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	30.09[0m
+2024-02-11 12:46:47,853 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:46:47,853 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:46:47,853 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:46:47,853 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:46:48,896 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0024, 0.0018001480384799997][0m
+2024-02-11 12:46:48,897 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:46:49,918 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[5e-05, 3.7503084135e-05][0m
+2024-02-11 12:46:49,918 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:46:50,907 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [28.1, 301.1, 28.1, 301.1, 28.2, 301.2, 28.0, 301.0, 27.9, 300.9][0m
+2024-02-11 12:46:50,908 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:46:50,908 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:46:50,908 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 4.100971698760986.[0m
+2024-02-11 12:46:53,833 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	30.38[0m
+2024-02-11 12:46:53,840 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:46:53,840 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0024, 0.0018001480384799997, 5e-05, 3.7503084135e-05, datetime.datetime(2024, 2, 11, 12, 46, 50, 907920), 28.1, 301.1, 28.1, 301.1, 28.2, 301.2, 28.0, 301.0, 27.9, 300.9, '35.16', 30.09, 0.0, []][0m
+2024-02-11 12:46:53,847 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:46:53,847 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0379509925842285.[0m
+2024-02-11 12:46:59,886 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	30.66[0m
+2024-02-11 12:46:59,894 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:46:59,894 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0794157981872559.[0m
+2024-02-11 12:47:05,871 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	30.92[0m
+2024-02-11 12:47:05,878 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:47:05,878 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0581443309783936.[0m
+2024-02-11 12:47:11,856 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	31.19[0m
+2024-02-11 12:47:11,863 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:47:11,863 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0413849353790283.[0m
+2024-02-11 12:47:17,909 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	31.44[0m
+2024-02-11 12:47:17,915 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:47:17,915 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:47:17,915 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:47:17,915 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:47:18,955 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0024, 0.0018001480384799997][0m
+2024-02-11 12:47:18,956 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:47:19,974 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[5.3e-05, 3.97532691831e-05][0m
+2024-02-11 12:47:19,974 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:47:20,900 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [28.2, 301.2, 28.1, 301.1, 28.1, 301.1, 27.8, 300.8, 27.8, 300.8][0m
+2024-02-11 12:47:20,900 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:47:20,900 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:47:20,901 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 4.0735764503479.[0m
+2024-02-11 12:47:23,894 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	31.69[0m
+2024-02-11 12:47:23,900 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:47:23,901 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0024, 0.0018001480384799997, 5.3e-05, 3.97532691831e-05, datetime.datetime(2024, 2, 11, 12, 47, 20, 900571), 28.2, 301.2, 28.1, 301.1, 28.1, 301.1, 27.8, 300.8, 27.8, 300.8, '35.16', 31.44, 0.0, []][0m
+2024-02-11 12:47:23,908 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:47:23,908 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.078925371170044.[0m
+2024-02-11 12:47:29,879 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	31.93[0m
+2024-02-11 12:47:29,884 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:47:29,885 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0501413345336914.[0m
+2024-02-11 12:47:35,932 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	32.16[0m
+2024-02-11 12:47:35,938 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:47:35,939 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0989875793457031.[0m
+2024-02-11 12:47:41,984 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	32.38[0m
+2024-02-11 12:47:41,991 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:47:41,991 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.1464614868164062.[0m
+2024-02-11 12:47:47,902 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	32.61[0m
+2024-02-11 12:47:47,908 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:47:47,908 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:47:47,908 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:47:47,908 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:47:48,983 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0024, 0.0018001480384799997][0m
+2024-02-11 12:47:48,983 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:47:50,001 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[0.0003, 0.00022501850480999996][0m
+2024-02-11 12:47:50,001 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:47:50,973 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [28.4, 301.4, 28.5, 301.5, 28.1, 301.1, 27.9, 300.9, 27.9, 300.9][0m
+2024-02-11 12:47:50,974 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:47:50,974 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:47:50,974 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 4.123983860015869.[0m
+2024-02-11 12:47:53,888 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	32.83[0m
+2024-02-11 12:47:53,894 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:47:53,895 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0024, 0.0018001480384799997, 0.0003, 0.00022501850480999996, datetime.datetime(2024, 2, 11, 12, 47, 50, 974057), 28.4, 301.4, 28.5, 301.5, 28.1, 301.1, 27.9, 300.9, 27.9, 300.9, '35.16', 32.61, 0.0, []][0m
+2024-02-11 12:47:53,901 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:47:53,902 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0494766235351562.[0m
+2024-02-11 12:47:59,940 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	33.03[0m
+2024-02-11 12:47:59,946 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:47:59,946 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0888769626617432.[0m
+2024-02-11 12:48:05,926 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	33.24[0m
+2024-02-11 12:48:05,933 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:48:05,933 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.070220947265625.[0m
+2024-02-11 12:48:11,911 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	33.44[0m
+2024-02-11 12:48:11,919 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:48:11,919 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0511243343353271.[0m
+2024-02-11 12:48:17,964 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	33.65[0m
+2024-02-11 12:48:17,970 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:48:17,971 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:48:17,971 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:48:17,971 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:48:19,074 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0024, 0.0018001480384799997][0m
+2024-02-11 12:48:19,074 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:48:20,106 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[0.00015, 0.00011250925240499998][0m
+2024-02-11 12:48:20,106 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:48:21,094 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [29.0, 302.0, 29.0, 302.0, 28.4, 301.4, 28.2, 301.2, 28.3, 301.3][0m
+2024-02-11 12:48:21,094 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:48:21,094 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:48:21,095 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 4.221218109130859.[0m
+2024-02-11 12:48:23,950 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	33.85[0m
+2024-02-11 12:48:23,956 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:48:23,956 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0024, 0.0018001480384799997, 0.00015, 0.00011250925240499998, datetime.datetime(2024, 2, 11, 12, 48, 21, 94594), 29.0, 302.0, 29.0, 302.0, 28.4, 301.4, 28.2, 301.2, 28.3, 301.3, '35.16', 33.65, 0.0, []][0m
+2024-02-11 12:48:23,963 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:48:23,963 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.087841510772705.[0m
+2024-02-11 12:48:29,935 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	34.03[0m
+2024-02-11 12:48:29,941 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:48:29,941 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.060309648513794.[0m
+2024-02-11 12:48:35,921 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	34.21[0m
+2024-02-11 12:48:35,927 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:48:35,928 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0457727909088135.[0m
+2024-02-11 12:48:41,974 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	34.36[0m
+2024-02-11 12:48:41,980 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:48:41,980 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0930678844451904.[0m
+2024-02-11 12:48:47,959 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	34.5[0m
+2024-02-11 12:48:47,966 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:48:47,966 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:48:47,966 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:48:47,967 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:48:49,006 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0024, 0.0018001480384799997][0m
+2024-02-11 12:48:49,006 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:48:50,036 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[7.3e-05, 5.475450283709999e-05][0m
+2024-02-11 12:48:50,036 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:48:51,039 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [29.3, 302.3, 29.4, 302.4, 28.8, 301.8, 28.5, 301.5, 28.8, 301.8][0m
+2024-02-11 12:48:51,039 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:48:51,039 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:48:51,039 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 4.149428129196167.[0m
+2024-02-11 12:48:53,945 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	34.62[0m
+2024-02-11 12:48:53,951 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:48:53,952 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0024, 0.0018001480384799997, 7.3e-05, 5.475450283709999e-05, datetime.datetime(2024, 2, 11, 12, 48, 51, 39560), 29.3, 302.3, 29.4, 302.4, 28.8, 301.8, 28.5, 301.5, 28.8, 301.8, '35.16', 34.5, 0.0, []][0m
+2024-02-11 12:48:53,958 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:48:53,958 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0665950775146484.[0m
+2024-02-11 12:48:59,931 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	34.74[0m
+2024-02-11 12:48:59,937 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:48:59,938 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0403664112091064.[0m
+2024-02-11 12:49:05,984 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	34.86[0m
+2024-02-11 12:49:05,990 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:49:05,990 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0886123180389404.[0m
+2024-02-11 12:49:11,970 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	34.96[0m
+2024-02-11 12:49:11,975 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:49:11,975 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0692791938781738.[0m
+2024-02-11 12:49:17,956 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.06[0m
+2024-02-11 12:49:17,963 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:49:17,964 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:49:17,964 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:49:17,964 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:49:19,002 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0024, 0.0018001480384799997][0m
+2024-02-11 12:49:19,002 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:49:20,030 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[3.3e-05, 2.47520355291e-05][0m
+2024-02-11 12:49:20,030 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:49:21,032 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [30.0, 303.0, 30.1, 303.1, 29.2, 302.2, 29.0, 302.0, 29.3, 302.3][0m
+2024-02-11 12:49:21,033 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:49:21,033 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:49:21,033 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 4.1229352951049805.[0m
+2024-02-11 12:49:23,942 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.15[0m
+2024-02-11 12:49:23,947 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:49:23,947 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0024, 0.0018001480384799997, 3.3e-05, 2.47520355291e-05, datetime.datetime(2024, 2, 11, 12, 49, 21, 33056), 30.0, 303.0, 30.1, 303.1, 29.2, 302.2, 29.0, 302.0, 29.3, 302.3, '35.16', 35.06, 0.0, []][0m
+2024-02-11 12:49:23,953 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:49:23,953 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0414254665374756.[0m
+2024-02-11 12:49:29,994 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.24[0m
+2024-02-11 12:49:30,001 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:49:30,002 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0847291946411133.[0m
+2024-02-11 12:49:35,980 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.33[0m
+2024-02-11 12:49:35,987 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:49:35,987 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.065065622329712.[0m
+2024-02-11 12:49:42,032 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.41[0m
+2024-02-11 12:49:42,038 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:49:42,038 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.1120831966400146.[0m
+2024-02-11 12:49:48,085 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.49[0m
+2024-02-11 12:49:48,099 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:49:48,099 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:49:48,099 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:49:48,099 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:49:49,141 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0024, 0.0018001480384799997][0m
+2024-02-11 12:49:49,141 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:49:50,167 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[2.1e-05, 1.5751295336699997e-05][0m
+2024-02-11 12:49:50,168 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:49:51,153 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [30.5, 303.5, 30.6, 303.6, 29.7, 302.7, 29.5, 302.5, 29.9, 302.9][0m
+2024-02-11 12:49:51,154 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:49:51,154 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:49:51,154 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 4.2240166664123535.[0m
+2024-02-11 12:49:54,071 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.56[0m
+2024-02-11 12:49:54,077 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:49:54,077 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0024, 0.0018001480384799997, 2.1e-05, 1.5751295336699997e-05, datetime.datetime(2024, 2, 11, 12, 49, 51, 154093), 30.5, 303.5, 30.6, 303.6, 29.7, 302.7, 29.5, 302.5, 29.9, 302.9, '35.16', 35.49, 0.0, []][0m
+2024-02-11 12:49:54,083 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:49:54,083 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.1511890888214111.[0m
+2024-02-11 12:49:59,989 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.62[0m
+2024-02-11 12:49:59,996 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:49:59,996 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0594232082366943.[0m
+2024-02-11 12:50:05,974 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.68[0m
+2024-02-11 12:50:05,980 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:50:05,980 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0379528999328613.[0m
+2024-02-11 12:50:12,027 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.73[0m
+2024-02-11 12:50:12,034 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:50:12,034 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0882456302642822.[0m
+2024-02-11 12:50:18,012 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.78[0m
+2024-02-11 12:50:18,019 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:50:18,019 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:50:18,020 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:50:18,020 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:50:19,057 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0024, 0.0018001480384799997][0m
+2024-02-11 12:50:19,057 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:50:20,081 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[5.1e-05, 3.82531458177e-05][0m
+2024-02-11 12:50:20,081 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:50:21,099 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [31.1, 304.1, 31.3, 304.3, 30.3, 303.3, 30.1, 303.1, 30.4, 303.4][0m
+2024-02-11 12:50:21,099 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:50:21,100 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:50:21,100 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 4.148555278778076.[0m
+2024-02-11 12:50:23,997 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.82[0m
+2024-02-11 12:50:24,002 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:50:24,003 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0024, 0.0018001480384799997, 5.1e-05, 3.82531458177e-05, datetime.datetime(2024, 2, 11, 12, 50, 21, 99757), 31.1, 304.1, 31.3, 304.3, 30.3, 303.3, 30.1, 303.1, 30.4, 303.4, '35.16', 35.78, 0.0, []][0m
+2024-02-11 12:50:24,008 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:50:24,008 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.054480791091919.[0m
+2024-02-11 12:50:29,982 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.87[0m
+2024-02-11 12:50:29,988 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:50:29,989 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0308003425598145.[0m
+2024-02-11 12:50:36,034 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.92[0m
+2024-02-11 12:50:36,040 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:50:36,040 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0781519412994385.[0m
+2024-02-11 12:50:42,021 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.16	|	CURRENT Temperature:	35.96[0m
+2024-02-11 12:50:42,034 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:50:42,034 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 1.0669746398925781.[0m
+2024-02-11 12:50:46,970 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Exiting the dwell[0m
+2024-02-11 12:50:46,970 - INFO - [30m[1m
+-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_[0m
+2024-02-11 12:50:46,971 - INFO - 
+[1m[34m                        [4mStarting the profile control ramp[0m[0m
+2024-02-11 12:50:49,082 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	35.04	|	CURRENT Temperature:	35.99[0m
+2024-02-11 12:50:49,087 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:50:49,087 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:50:49,087 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:50:49,087 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:50:50,123 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0023, 0.00172514187021][0m
+2024-02-11 12:50:50,123 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:50:51,145 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[7.4e-05, 5.5504564519799995e-05][0m
+2024-02-11 12:50:51,145 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:50:52,115 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [31.5, 304.5, 31.7, 304.7, 30.6, 303.6, 30.4, 303.4, 30.9, 303.9][0m
+2024-02-11 12:50:52,115 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:50:52,115 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:50:52,116 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 5.144719839096069.[0m
+2024-02-11 12:50:55,134 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	43.16	|	CURRENT Temperature:	36.02[0m
+2024-02-11 12:50:55,140 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:50:55,141 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0023, 0.00172514187021, 7.4e-05, 5.5504564519799995e-05, datetime.datetime(2024, 2, 11, 12, 50, 52, 115866), 31.5, 304.5, 31.7, 304.7, 30.6, 303.6, 30.4, 303.4, 30.9, 303.9, '35.04', 35.99, 0.0, []][0m
+2024-02-11 12:50:55,147 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:50:55,148 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.175828218460083.[0m
+2024-02-11 12:51:01,120 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	52.52	|	CURRENT Temperature:	36.04[0m
+2024-02-11 12:51:01,126 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:51:01,126 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.149810552597046.[0m
+2024-02-11 12:51:07,105 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	63.31	|	CURRENT Temperature:	36.06[0m
+2024-02-11 12:51:07,112 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:51:07,112 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.132235050201416.[0m
+2024-02-11 12:51:13,090 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	75.76	|	CURRENT Temperature:	36.09[0m
+2024-02-11 12:51:13,096 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:51:13,096 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.1141324043273926.[0m
+2024-02-11 12:51:19,144 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	90.10	|	CURRENT Temperature:	36.15[0m
+2024-02-11 12:51:19,150 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:51:19,151 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:51:19,151 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:51:19,151 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:51:20,198 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0023, 0.00172514187021][0m
+2024-02-11 12:51:20,198 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:51:21,219 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[0.00019, 0.000142511719713][0m
+2024-02-11 12:51:21,219 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:51:22,204 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [32.1, 305.1, 32.2, 305.2, 31.1, 304.1, 31.0, 304.0, 31.4, 304.4][0m
+2024-02-11 12:51:22,204 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:51:22,204 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:51:22,204 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 5.218542814254761.[0m
+2024-02-11 12:51:25,130 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	106.64	|	CURRENT Temperature:	36.24[0m
+2024-02-11 12:51:25,136 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:51:25,136 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0023, 0.00172514187021, 0.00019, 0.000142511719713, datetime.datetime(2024, 2, 11, 12, 51, 22, 204726), 32.1, 305.1, 32.2, 305.2, 31.1, 304.1, 31.0, 304.0, 31.4, 304.4, '90.10', 36.15, 0.0, []][0m
+2024-02-11 12:51:25,143 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:51:25,143 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.1564927101135254.[0m
+2024-02-11 12:51:31,115 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	125.71	|	CURRENT Temperature:	36.37[0m
+2024-02-11 12:51:31,121 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:51:31,121 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.1297385692596436.[0m
+2024-02-11 12:51:37,167 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	147.69	|	CURRENT Temperature:	36.56[0m
+2024-02-11 12:51:37,179 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:51:37,180 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.1857612133026123.[0m
+2024-02-11 12:51:43,153 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	173.04	|	CURRENT Temperature:	36.83[0m
+2024-02-11 12:51:43,158 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:51:43,158 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.159684896469116.[0m
+2024-02-11 12:51:49,206 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	202.26	|	CURRENT Temperature:	37.19[0m
+2024-02-11 12:51:49,212 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:51:49,212 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:51:49,213 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:51:49,213 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:51:50,257 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0022, 0.00165013570194][0m
+2024-02-11 12:51:50,257 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:51:51,276 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[8.9e-05, 6.675548976029999e-05][0m
+2024-02-11 12:51:51,277 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:51:52,213 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [32.5, 305.5, 32.7, 305.7, 31.6, 304.6, 31.4, 304.4, 31.9, 304.9][0m
+2024-02-11 12:51:52,213 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:51:52,214 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:51:52,214 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 5.211747407913208.[0m
+2024-02-11 12:51:55,190 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	235.	|	CURRENT Temperature:	37.61[0m
+2024-02-11 12:51:55,197 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:51:55,197 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0022, 0.00165013570194, 8.9e-05, 6.675548976029999e-05, datetime.datetime(2024, 2, 11, 12, 51, 52, 213907), 32.5, 305.5, 32.7, 305.7, 31.6, 304.6, 31.4, 304.4, 31.9, 304.9, '202.26', 37.19, 0.0, []][0m
+2024-02-11 12:51:55,203 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:51:55,204 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.201058864593506.[0m
+2024-02-11 12:52:01,311 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	274.	|	CURRENT Temperature:	38.07[0m
+2024-02-11 12:52:01,317 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:52:01,317 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.3099400997161865.[0m
+2024-02-11 12:52:07,296 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	319.	|	CURRENT Temperature:	38.53[0m
+2024-02-11 12:52:07,302 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:52:07,303 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.2919821739196777.[0m
+2024-02-11 12:52:13,148 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	371.	|	CURRENT Temperature:	38.93[0m
+2024-02-11 12:52:13,154 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:52:13,155 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.1396970748901367.[0m
+2024-02-11 12:52:19,133 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	430.	|	CURRENT Temperature:	39.34[0m
+2024-02-11 12:52:19,139 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:52:19,139 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1[0m
+2024-02-11 12:52:19,140 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani1 success 
+ Data	:	[-1, -1][0m
+2024-02-11 12:52:19,140 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2[0m
+2024-02-11 12:52:20,174 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading pirani2 success 
+ Data	:	[0.0022, 0.00165013570194][0m
+2024-02-11 12:52:20,174 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning[0m
+2024-02-11 12:52:21,190 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading penning success 
+ Data	:	[0.00019, 0.000142511719713][0m
+2024-02-11 12:52:21,190 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples[0m
+2024-02-11 12:52:22,175 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Reading thermocouples success  
+ DATA	:	 [32.9, 305.9, 33.2, 306.2, 32.1, 305.1, 31.9, 304.9, 32.4, 305.4][0m
+2024-02-11 12:52:22,175 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Sensor read completed[0m
+2024-02-11 12:52:22,175 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: Initiating the sensor log[0m
+2024-02-11 12:52:22,176 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 5.157746315002441.[0m
+2024-02-11 12:52:24,814 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'data_log': False}.[0m
+2024-02-11 12:52:24,815 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: data log stopped.[0m
+2024-02-11 12:52:24,815 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'data log stopped'}.[0m
+2024-02-11 12:52:25,186 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SET Temperature:	499.	|	CURRENT Temperature:	39.74[0m
+2024-02-11 12:52:25,191 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: CHILLER DATA updated tp table successfully[0m
+2024-02-11 12:52:25,191 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR Values:	 [-1, -1, 0.0022, 0.00165013570194, 0.00019, 0.000142511719713, datetime.datetime(2024, 2, 11, 12, 52, 22, 175610), 32.9, 305.9, 33.2, 306.2, 32.1, 305.1, 31.9, 304.9, 32.4, 305.4, '430.', 39.34, 0.0, []][0m
+2024-02-11 12:52:25,197 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: SENSOR DATA updated tp table successfully[0m
+2024-02-11 12:52:25,198 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: current iteration executed time:	 2.1797726154327393.[0m
+2024-02-11 12:52:32,025 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:35,026 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:35,451 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'chiller': 'OFF'}.[0m
+2024-02-11 12:52:35,451 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: checking the chiller connection state using config file[0m
+2024-02-11 12:52:36,547 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: chiller_state :OFF[0m
+2024-02-11 12:52:36,547 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'OFF'}.[0m
+2024-02-11 12:52:38,029 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:38,157 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'database_disconnect': True}.[0m
+2024-02-11 12:52:38,157 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: checking the database connection state using config file[0m
+2024-02-11 12:52:38,157 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: database connection successfully closed[0m
+2024-02-11 12:52:38,158 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'Database disconnected'}.[0m
+2024-02-11 12:52:41,033 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:44,036 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:45,453 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: received data:	 {'connection': False}.[0m
+2024-02-11 12:52:45,454 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: sent data:	 {'feed': 'Disconnected'}.[0m
+2024-02-11 12:52:47,040 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:47,456 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: client connection closed successfully.[0m
+2024-02-11 12:52:47,457 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:52:47,958 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:52:48,459 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:52:48,960 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:52:50,042 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:53,045 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:55,320 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: received data {'Terminate_DAQ': [None, None, None, True]}[0m
+2024-02-11 12:52:55,320 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: received data validated successfully[0m
+2024-02-11 12:52:55,321 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Initiating the Daq termination[0m
+2024-02-11 12:52:55,321 - DEBUG - [34m
+DAQ	:	[0m[36mMAIN	: force stopping the data log[0m
+2024-02-11 12:52:55,822 - DEBUG - [34m
+DAQ	:	[0m[36mMAIN	: force stopping the data log[0m
+2024-02-11 12:52:56,049 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:56,323 - DEBUG - [34m
+DAQ	:	[0m[36mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:56,824 - DEBUG - [34m
+DAQ	:	[0m[36mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:57,325 - DEBUG - [34m
+DAQ	:	[0m[36mMAIN	: setting profile control to False[0m
+2024-02-11 12:52:57,826 - DEBUG - [34m
+DAQ	:	[0m[36mMAIN	: setting profile control to False[0m
+2024-02-11 12:52:58,327 - DEBUG - [34m
+DAQ	:	[0m[36mMAIN	: setting profile control to False[0m
+2024-02-11 12:52:58,827 - DEBUG - [34m
+DAQ	:	[0m[36mMAIN	: setting profile control to False[0m
+2024-02-11 12:52:59,050 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:52:59,328 - DEBUG - [34m
+DAQ	:	[0m[36mMAIN	: Initiating the profile reset to quit the profile ctrl[0m
+2024-02-11 12:52:59,471 - ERROR - [34m
+DAQ	:	[0m[31msocket	: timed out[0m
+Traceback (most recent call last):
+  File "/home/tvc/Desktop/DAQ1.1/socket_server/__init__.py", line 57, in __listen_client
+    client_socket, client_address = server_socket.accept()
+  File "/usr/lib/python3.10/socket.py", line 293, in accept
+    fd, addr = self._accept()
+TimeoutError: timed out
+2024-02-11 12:52:59,472 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:52:59,829 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:52:59,972 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:53:00,330 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:53:00,473 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:53:00,831 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:53:00,974 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Waiting for the incoming connections set time out is 10 s[0m
+2024-02-11 12:53:01,331 - WARNING - [34m
+DAQ	:	[0m[33mCLI	: Response data {'Terminate_DAQ': ['Initiated the DAQ Termination process']}[0m
+2024-02-11 12:53:02,050 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Data log is on Pause[0m
+2024-02-11 12:53:02,050 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: profile reset initiated quiting the ramp control mode[0m
+2024-02-11 12:53:02,050 - WARNING - [34m
+DAQ	:	[0m[33mMAIN	: Quitting the profile control[0m
+2024-02-11 12:53:02,050 - DEBUG - [34m[1m
+DAQ	:	[0m[32mMAIN	: completed profile control[0m
+2024-02-11 12:53:02,051 - INFO - [30m[1m
+-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_[0m
+2024-02-11 12:53:02,051 - INFO - 
+[1m[34m                            [4mclosing the socket server[0m[0m
+2024-02-11 12:53:02,051 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: requesting the server to close[0m
+2024-02-11 12:53:02,051 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Initiating the client_connection shutdown for read / write operation[0m
+2024-02-11 12:53:02,552 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Initiating the client_connection shutdown for read / write operation[0m
+2024-02-11 12:53:03,052 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Initiating the client_connection shutdown for read / write operation[0m
+2024-02-11 12:53:03,553 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: Initiating the client_connection shutdown for read / write operation[0m
+2024-02-11 12:53:04,053 - ERROR - [34m
+DAQ	:	[0m[31msocket	: [Errno 9] Bad file descriptor[0m
+Traceback (most recent call last):
+  File "/home/tvc/Desktop/DAQ1.1/socket_server/__init__.py", line 99, in __close_server
+    __socket_shut_RDWR(LOGGER=LOGGER)
+  File "/home/tvc/Desktop/DAQ1.1/socket_server/__init__.py", line 153, in __socket_shut_RDWR
+    client_socket.shutdown(socket.SHUT_RDWR)
+OSError: [Errno 9] Bad file descriptor
+2024-02-11 12:53:04,054 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: client connection close[0m
+2024-02-11 12:53:04,054 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: waiting 40 sec for the socket port to close......[0m
+2024-02-11 12:53:04,054 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 1 sec [0m
+2024-02-11 12:53:04,555 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 1 sec [0m
+2024-02-11 12:53:05,056 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 1 sec [0m
+2024-02-11 12:53:05,556 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 1 sec [0m
+2024-02-11 12:53:06,057 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 2 sec [0m
+2024-02-11 12:53:06,558 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 2 sec [0m
+2024-02-11 12:53:07,059 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 2 sec [0m
+2024-02-11 12:53:07,560 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 2 sec [0m
+2024-02-11 12:53:08,061 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 3 sec [0m
+2024-02-11 12:53:08,562 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 3 sec [0m
+2024-02-11 12:53:09,063 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 3 sec [0m
+2024-02-11 12:53:09,564 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 3 sec [0m
+2024-02-11 12:53:10,065 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 4 sec [0m
+2024-02-11 12:53:10,566 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 4 sec [0m
+2024-02-11 12:53:11,067 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 4 sec [0m
+2024-02-11 12:53:11,482 - ERROR - [34m
+DAQ	:	[0m[31msocket	: timed out[0m
+Traceback (most recent call last):
+  File "/home/tvc/Desktop/DAQ1.1/socket_server/__init__.py", line 57, in __listen_client
+    client_socket, client_address = server_socket.accept()
+  File "/usr/lib/python3.10/socket.py", line 293, in accept
+    fd, addr = self._accept()
+TimeoutError: timed out
+2024-02-11 12:53:11,482 - DEBUG - [34m[1m
+DAQ	:	[0m[32msocket	: server socket close[0m
+2024-02-11 12:53:11,482 - ERROR - [34m
+DAQ	:	[0m[31msocket	: server state has changed to False quiting the server mode[0m
+NoneType: None
+2024-02-11 12:53:11,482 - WARNING - [34m
+DAQ	:	[0m[33msocket	: Dash socket server not active[0m
+2024-02-11 12:53:11,483 - ERROR - [34m
+DAQ	:	[0m[31msocket	: SOCKET thread closed successfully[0m
+NoneType: None
+2024-02-11 12:53:11,567 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: SOCKET thread closed successfully[0m
+2024-02-11 12:53:12,068 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 5 sec [0m
+2024-02-11 12:53:12,569 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 5 sec [0m
+2024-02-11 12:53:13,070 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 5 sec [0m
+2024-02-11 12:53:13,571 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 5 sec [0m
+2024-02-11 12:53:14,072 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 6 sec [0m
+2024-02-11 12:53:14,573 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 6 sec [0m
+2024-02-11 12:53:15,074 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 6 sec [0m
+2024-02-11 12:53:15,575 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 6 sec [0m
+2024-02-11 12:53:16,076 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 7 sec [0m
+2024-02-11 12:53:16,576 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 7 sec [0m
+2024-02-11 12:53:17,077 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 7 sec [0m
+2024-02-11 12:53:17,578 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 7 sec [0m
+2024-02-11 12:53:18,079 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 8 sec [0m
+2024-02-11 12:53:18,580 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 8 sec [0m
+2024-02-11 12:53:19,081 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 8 sec [0m
+2024-02-11 12:53:19,582 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 8 sec [0m
+2024-02-11 12:53:20,083 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 9 sec [0m
+2024-02-11 12:53:20,584 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 9 sec [0m
+2024-02-11 12:53:21,085 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 9 sec [0m
+2024-02-11 12:53:21,586 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 9 sec [0m
+2024-02-11 12:53:22,087 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 10 sec [0m
+2024-02-11 12:53:22,588 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 10 sec [0m
+2024-02-11 12:53:23,088 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 10 sec [0m
+2024-02-11 12:53:23,589 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 10 sec [0m
+2024-02-11 12:53:24,090 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 11 sec [0m
+2024-02-11 12:53:24,591 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 11 sec [0m
+2024-02-11 12:53:25,092 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 11 sec [0m
+2024-02-11 12:53:25,592 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 11 sec [0m
+2024-02-11 12:53:26,093 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 12 sec [0m
+2024-02-11 12:53:26,594 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 12 sec [0m
+2024-02-11 12:53:27,095 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 12 sec [0m
+2024-02-11 12:53:27,596 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 12 sec [0m
+2024-02-11 12:53:28,096 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 13 sec [0m
+2024-02-11 12:53:28,597 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 13 sec [0m
+2024-02-11 12:53:29,098 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 13 sec [0m
+2024-02-11 12:53:29,599 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 13 sec [0m
+2024-02-11 12:53:30,100 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 14 sec [0m
+2024-02-11 12:53:30,601 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 14 sec [0m
+2024-02-11 12:53:31,102 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 14 sec [0m
+2024-02-11 12:53:31,603 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 14 sec [0m
+2024-02-11 12:53:32,104 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 15 sec [0m
+2024-02-11 12:53:32,605 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 15 sec [0m
+2024-02-11 12:53:33,106 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 15 sec [0m
+2024-02-11 12:53:33,607 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 15 sec [0m
+2024-02-11 12:53:34,108 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 16 sec [0m
+2024-02-11 12:53:34,609 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 16 sec [0m
+2024-02-11 12:53:35,110 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 16 sec [0m
+2024-02-11 12:53:35,610 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 16 sec [0m
+2024-02-11 12:53:36,111 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 17 sec [0m
+2024-02-11 12:53:36,612 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 17 sec [0m
+2024-02-11 12:53:37,112 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 17 sec [0m
+2024-02-11 12:53:37,614 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 17 sec [0m
+2024-02-11 12:53:38,114 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 18 sec [0m
+2024-02-11 12:53:38,615 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 18 sec [0m
+2024-02-11 12:53:39,116 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 18 sec [0m
+2024-02-11 12:53:39,617 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 18 sec [0m
+2024-02-11 12:53:40,118 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 19 sec [0m
+2024-02-11 12:53:40,619 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 19 sec [0m
+2024-02-11 12:53:41,119 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 19 sec [0m
+2024-02-11 12:53:41,620 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 19 sec [0m
+2024-02-11 12:53:42,120 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 20 sec [0m
+2024-02-11 12:53:42,621 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 20 sec [0m
+2024-02-11 12:53:43,121 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 20 sec [0m
+2024-02-11 12:53:43,622 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 20 sec [0m
+2024-02-11 12:53:44,124 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 21 sec [0m
+2024-02-11 12:53:44,625 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 21 sec [0m
+2024-02-11 12:53:45,126 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 21 sec [0m
+2024-02-11 12:53:45,627 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 21 sec [0m
+2024-02-11 12:53:46,128 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 22 sec [0m
+2024-02-11 12:53:46,629 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 22 sec [0m
+2024-02-11 12:53:47,130 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 22 sec [0m
+2024-02-11 12:53:47,631 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 22 sec [0m
+2024-02-11 12:53:48,132 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 23 sec [0m
+2024-02-11 12:53:48,634 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 23 sec [0m
+2024-02-11 12:53:49,135 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 23 sec [0m
+2024-02-11 12:53:49,636 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 23 sec [0m
+2024-02-11 12:53:50,137 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 24 sec [0m
+2024-02-11 12:53:50,638 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 24 sec [0m
+2024-02-11 12:53:51,139 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 24 sec [0m
+2024-02-11 12:53:51,640 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 24 sec [0m
+2024-02-11 12:53:52,141 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 25 sec [0m
+2024-02-11 12:53:52,642 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 25 sec [0m
+2024-02-11 12:53:53,143 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 25 sec [0m
+2024-02-11 12:53:53,644 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 25 sec [0m
+2024-02-11 12:53:54,146 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 26 sec [0m
+2024-02-11 12:53:54,647 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 26 sec [0m
+2024-02-11 12:53:55,148 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 26 sec [0m
+2024-02-11 12:53:55,649 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 26 sec [0m
+2024-02-11 12:53:56,150 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 27 sec [0m
+2024-02-11 12:53:56,651 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 27 sec [0m
+2024-02-11 12:53:57,152 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 27 sec [0m
+2024-02-11 12:53:57,653 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 27 sec [0m
+2024-02-11 12:53:58,154 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 28 sec [0m
+2024-02-11 12:53:58,655 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 28 sec [0m
+2024-02-11 12:53:59,156 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 28 sec [0m
+2024-02-11 12:53:59,658 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 28 sec [0m
+2024-02-11 12:54:00,159 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 29 sec [0m
+2024-02-11 12:54:00,660 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 29 sec [0m
+2024-02-11 12:54:01,160 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 29 sec [0m
+2024-02-11 12:54:01,661 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 29 sec [0m
+2024-02-11 12:54:02,162 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 30 sec [0m
+2024-02-11 12:54:02,663 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 30 sec [0m
+2024-02-11 12:54:03,164 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 30 sec [0m
+2024-02-11 12:54:03,665 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 30 sec [0m
+2024-02-11 12:54:04,166 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 31 sec [0m
+2024-02-11 12:54:04,667 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 31 sec [0m
+2024-02-11 12:54:05,168 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 31 sec [0m
+2024-02-11 12:54:05,668 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 31 sec [0m
+2024-02-11 12:54:06,169 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 32 sec [0m
+2024-02-11 12:54:06,670 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 32 sec [0m
+2024-02-11 12:54:07,170 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 32 sec [0m
+2024-02-11 12:54:07,671 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 32 sec [0m
+2024-02-11 12:54:08,172 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 33 sec [0m
+2024-02-11 12:54:08,673 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 33 sec [0m
+2024-02-11 12:54:09,174 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 33 sec [0m
+2024-02-11 12:54:09,675 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 33 sec [0m
+2024-02-11 12:54:10,176 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 34 sec [0m
+2024-02-11 12:54:10,677 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 34 sec [0m
+2024-02-11 12:54:11,177 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 34 sec [0m
+2024-02-11 12:54:11,678 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 34 sec [0m
+2024-02-11 12:54:12,179 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 35 sec [0m
+2024-02-11 12:54:12,680 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 35 sec [0m
+2024-02-11 12:54:13,180 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 35 sec [0m
+2024-02-11 12:54:13,681 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 35 sec [0m
+2024-02-11 12:54:14,183 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 36 sec [0m
+2024-02-11 12:54:14,684 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 36 sec [0m
+2024-02-11 12:54:15,184 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 36 sec [0m
+2024-02-11 12:54:15,685 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 36 sec [0m
+2024-02-11 12:54:16,186 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 37 sec [0m
+2024-02-11 12:54:16,687 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 37 sec [0m
+2024-02-11 12:54:17,188 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 37 sec [0m
+2024-02-11 12:54:17,689 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 37 sec [0m
+2024-02-11 12:54:18,190 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 38 sec [0m
+2024-02-11 12:54:18,691 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 38 sec [0m
+2024-02-11 12:54:19,192 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 38 sec [0m
+2024-02-11 12:54:19,693 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 38 sec [0m
+2024-02-11 12:54:20,194 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 39 sec [0m
+2024-02-11 12:54:20,695 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 39 sec [0m
+2024-02-11 12:54:21,196 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 39 sec [0m
+2024-02-11 12:54:21,697 - DEBUG - [34m
+DAQ	:	[0m[36msocket	: waiting 39 sec [0m
+2024-02-11 12:54:22,198 - INFO - [30m[1m
+-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_[0m
+2024-02-11 12:54:22,198 - INFO - 
+[1m[34m                              [4mUSB port resign begin[0m[0m
+2024-02-11 12:54:22,199 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device path and connection state from config file[0m
+2024-02-11 12:54:22,700 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device path and connection state from config file[0m
+2024-02-11 12:54:23,201 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device path and connection state from config file[0m
+2024-02-11 12:54:23,702 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device path and connection state from config file[0m
+2024-02-11 12:54:24,203 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: read all the properties[0m
+2024-02-11 12:54:24,204 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device chiller[0m
+2024-02-11 12:54:24,705 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device chiller[0m
+2024-02-11 12:54:25,206 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device chiller[0m
+2024-02-11 12:54:25,707 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device chiller[0m
+2024-02-11 12:54:26,208 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: USB PORT: /dev/ttyUSB1[0m
+2024-02-11 12:54:26,490 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: closed serial object successfully[0m
+2024-02-11 12:54:26,491 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani1[0m
+2024-02-11 12:54:26,992 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani1[0m
+2024-02-11 12:54:27,493 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani1[0m
+2024-02-11 12:54:27,994 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani1[0m
+2024-02-11 12:54:28,495 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: USB PORT: /dev/ttyUSB3[0m
+2024-02-11 12:54:28,500 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: closed serial object successfully[0m
+2024-02-11 12:54:28,500 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani2[0m
+2024-02-11 12:54:29,001 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani2[0m
+2024-02-11 12:54:29,502 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani2[0m
+2024-02-11 12:54:30,003 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device pirani2[0m
+2024-02-11 12:54:30,504 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: USB PORT: /dev/ttyUSB0[0m
+2024-02-11 12:54:30,510 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: closed serial object successfully[0m
+2024-02-11 12:54:30,511 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device penning[0m
+2024-02-11 12:54:31,012 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device penning[0m
+2024-02-11 12:54:31,513 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device penning[0m
+2024-02-11 12:54:32,014 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device penning[0m
+2024-02-11 12:54:32,515 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: USB PORT: /dev/ttyUSB4[0m
+2024-02-11 12:54:32,520 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: closed serial object successfully[0m
+2024-02-11 12:54:32,521 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device thermocouple[0m
+2024-02-11 12:54:33,022 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device thermocouple[0m
+2024-02-11 12:54:33,523 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device thermocouple[0m
+2024-02-11 12:54:34,024 - DEBUG - [34m
+DAQ	:	[0m[36mCLI	: checking the device thermocouple[0m
+2024-02-11 12:54:34,525 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: USB PORT: /dev/ttyUSB2[0m
+2024-02-11 12:54:34,529 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: closed serial object successfully[0m
+2024-02-11 12:54:34,529 - ERROR - [34m
+DAQ	:	[0m[31mMAIN	: Thread End successfully[0m
+NoneType: None
+2024-02-11 12:54:43,209 - DEBUG - [34m[1m
+DAQ	:	[0m[32mCLI	: received data {'connection': [None, None, None, False]}[0m
+2024-02-11 12:54:43,209 - ERROR - [34m
+DAQ	:	[0m[31mCLI	: CLI server Disconnected [0m
+NoneType: None

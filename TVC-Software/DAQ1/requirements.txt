@@ -1,0 +1,8 @@
+colorama==0.4.6
+minimalmodbus==2.0.1
+numpy==1.24.4
+prompt_toolkit==3.0.39
+psycopg2==2.9.6
+pydantic==2.0.2
+pyserial==3.5
+setuptools==68.0.0
